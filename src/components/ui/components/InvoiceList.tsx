@@ -6,7 +6,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Icon } from "lucide-react";
+
 const invoices = [
   {
     title: "client Name",
@@ -63,8 +63,8 @@ const InvoiceList = () => {
           </AccordionTrigger>
           <AccordionContent>
             <div className="divide-y">
-              {invoices.map((invoice) => (
-                <InvoiceCard {...invoice} />
+              {invoices.map((invoice, index) => (
+                <InvoiceCard key={index} {...invoice} />
               ))}
             </div>
           </AccordionContent>
